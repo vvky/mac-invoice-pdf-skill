@@ -1,0 +1,5 @@
+.DS_Store
+invoice_amounts.csv
+input/*.pdf
+output/*
+!output/.gitkeep
